@@ -1,0 +1,15 @@
+{
+  "name": "link-manager",
+  "version": "1.0.0",
+  "description": "App para organizar e verificar links favoritos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0",
+    "lowdb": "^1.0.0"
+  }
+}
