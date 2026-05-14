@@ -1,0 +1,57 @@
+# Excel and Office files
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.csv
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# VBA
+*.bas.bak
+*.vba.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Temp files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
